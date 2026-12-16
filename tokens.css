@@ -1,0 +1,88 @@
+/* ==========================================================================
+   PAW & MEADOW — 3-Layer Design Token Architecture
+   Soft Typography: Old Standard TT (Headings) + URW Gothic (Body & UI)
+   ========================================================================== */
+
+:root {
+  /* Layer 1: Primitive Scale & Motion */
+  --font-display: 'Old Standard TT', Georgia, serif;
+  --font-body: 'URW Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.78rem;
+  --text-sm: 0.89rem;
+  --text-base: 0.99rem;
+  --text-lg: 1.12rem;
+  --text-xl: clamp(1.36rem, 1.12rem + 0.78vw, 1.82rem);
+  --text-2xl: clamp(1.92rem, 1.46rem + 1.55vw, 2.72rem);
+  --text-hero: clamp(2.28rem, 1.65rem + 2.35vw, 3.55rem);
+
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 34px;
+  --radius-pill: 999px;
+
+  --container-max: 1180px;
+  --ease-meadow: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 340ms;
+  --dur-slow: 740ms;
+
+  /* Layer 2: Default Theme (Clover Cream — Warm Botanical Light) */
+  --bg: #FAF8F2;
+  --bg-subtle: #F0ECE0;
+  --surface: #FFFFFF;
+  --ink: #252B24;
+  --ink-muted: #555E53;
+  --ink-soft: #757E73;
+  --accent: #4E7052;
+  --accent-hover: #3D5B41;
+  --accent-fg: #FAFBF8;
+  --accent-soft: rgba(78, 112, 82, 0.12);
+  --warm: #C47A4A;
+  --warm-soft: rgba(196, 122, 74, 0.14);
+  --border: rgba(37, 43, 36, 0.11);
+  --border-strong: rgba(37, 43, 36, 0.22);
+  --shadow-soft: 0 12px 32px rgba(37, 43, 36, 0.055);
+  --shadow-card: 0 18px 42px rgba(37, 43, 36, 0.085);
+  --focus-ring: 0 0 0 3px rgba(78, 112, 82, 0.36);
+}
+
+[data-theme="oatmeal-meadow"] {
+  --bg: #F2EDE3;
+  --bg-subtle: #E7E0D3;
+  --surface: #FBF9F4;
+  --ink: #28251F;
+  --ink-muted: #5A5347;
+  --ink-soft: #787062;
+  --accent: #7A603E;
+  --accent-hover: #624C30;
+  --accent-fg: #FCFBF8;
+  --accent-soft: rgba(122, 96, 62, 0.13);
+  --warm: #5A7459;
+  --warm-soft: rgba(90, 116, 89, 0.14);
+  --border: rgba(40, 37, 31, 0.13);
+  --border-strong: rgba(40, 37, 31, 0.24);
+  --shadow-soft: 0 12px 32px rgba(40, 37, 31, 0.065);
+  --shadow-card: 0 18px 42px rgba(40, 37, 31, 0.095);
+  --focus-ring: 0 0 0 3px rgba(122, 96, 62, 0.36);
+}
+
+[data-theme="forest-dusk"] {
+  --bg: #161B17;
+  --bg-subtle: #1D241E;
+  --surface: #202721;
+  --ink: #F2F0E8;
+  --ink-muted: #C7CBC2;
+  --ink-soft: #9CA397;
+  --accent: #96BE98;
+  --accent-hover: #ADD0AF;
+  --accent-fg: #141A15;
+  --accent-soft: rgba(150, 190, 152, 0.16);
+  --warm: #E2A378;
+  --warm-soft: rgba(226, 163, 120, 0.16);
+  --border: rgba(242, 240, 232, 0.12);
+  --border-strong: rgba(242, 240, 232, 0.24);
+  --shadow-soft: 0 14px 36px rgba(0, 0, 0, 0.38);
+  --shadow-card: 0 18px 46px rgba(0, 0, 0, 0.46);
+  --focus-ring: 0 0 0 3px rgba(150, 190, 152, 0.42);
+}
